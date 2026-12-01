@@ -2,6 +2,43 @@
 __pycache__/
 *.py[codz]
 *$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Cursor
+.cursor/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Test results
+reports/executions/
+reports/screenshots/
+reports/history.json
+test-results/
+playwright-report/
 
 # C extensions
 *.so
@@ -148,16 +185,6 @@ activemq-data/
 
 # SageMath parsed files
 *.sage.py
-
-# Environments
-.env
-.envrc
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
 
 # Conda environments
 conda-meta/
